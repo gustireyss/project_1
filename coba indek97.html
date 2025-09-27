@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PemesananSayuran_PasarSwalayan</title>
+  <style>
+    :root{
+      --bg:#f2f3f8; --card:#304dc2; --accent:#6ce82e; --muted:#000308; --glass:rgba(55, 75, 226, 0.898);
+      --maxw:1100px; --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#0f172a;background:var(--bg)}
+
+    header{background:linear-gradient(90deg,#304dc2,#4a99ed);padding:20px 16px;border-bottom:1px solid #304dc2}
+    .wrap{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fafbfd;font-weight:800}
+    h1{font-size:18px;margin:0}
+    .subtitle{color:var(--muted);font-size:13px}
+
+    main{max-width:var(--maxw);margin:24px auto;padding:0 16px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:16px;box-shadow:0 6px 18px rgba(230, 62, 6, 0.04)}
+    .products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+
+    .product{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;border:1px solid #eef3f0}
+    .thumb{width:72px;height:72px;border-radius:8px;background:var(--glass);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px}
+    .pinfo h3{margin:0;font-size:16px}
+    .meta{color:var(--muted);font-size:13px;margin-top:6px}
+    .paction{margin-top:10px;display:flex;gap:8px;align-items:center}
+    .btn{border:none;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid #cfead6;color:var(--accent)}
+
+    aside .cart-empty{color:var(--muted);}
+    .cart-item{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:8px;border:1px solid #f1f5f4;margin-bottom:8px}
+    .cart-item small{color:var(--muted)}
+
+    .total{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-weight:700}
+    form.checkout{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+    input,textarea,select{padding:8px;border-radius:8px;border:1px solid #e6eef3;font-size:14px}
+    button.full{width:100%;padding:10px;border-radius:10px;border:none;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+
+    footer{max-width:var(--maxw);margin:28px auto;text-align:center;color:var(--muted);font-size:13px;padding:6px}
+
+    @media (max-width:980px){.grid{grid-template-columns:1fr}.products{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <div><img src="Presiden Konoha.jpg" alt="logo Profile" width="90"></div>
+        <div>
+          <h1>Rey's Vegetables</h1>
+          <div class="subtitle">Pasar Cigasong Majalengka</div>
+          <div class="subtitle">081312545499 (Gusti Reyhans)</div>
+        </div>
+      </div>
+      <div class="subtitle"><h4>PROFILE</h4></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="card">
+        <h2>Daftar Produk</h2>
+        <p class="subtitle">Hallo, Kami Menyediakan Produk Dan Pelayanan Terbaik</p>
+
+        <div class="products" role="list">
+
+          <article class="product" role="listitem">
+            <div class="thumb"><img src="https://pasarsegar.co.id/wp-content/uploads/2020/12/name-222-1.jpg" alt="Logo bayam" width="80"></div>
+            <div class="pinfo">
+              <h3>Bayam</h3>
+              <div class="meta">Rp 5.000 / ikat • Stok 50</div>
+              <div class="paction">
+                <button class="btn">Tambah</button>
+                <button class="btn ghost">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" role="listitem">
+            <div class="thumb"><img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//96/MTA-10783157/hypermart_daun-kangkung-ikat-150-gr_full01.jpg" alt="Logo kangkung" width="80"></div>
+            <div class="pinfo">
+              <h3>Kangkung</h3>
+              <div class="meta">Rp 4.500 / ikat • Stok 40</div>
+              <div class="paction">
+                <button class="btn">Tambah</button>
+                <button class="btn ghost">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" role="listitem">
+            <div class="thumb"><img src="https://balifoodstore.com/10-large_default/wortel-500gr.jpg" alt="Logo wortel" width="80"></div>
+            <div class="pinfo">
+              <h3>Wortel</h3>
+              <div class="meta">Rp 8.000 / kg • Stok 30</div>
+              <div class="paction">
+                <button class="btn">Tambah</button>
+                <button class="btn ghost">Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" role="listitem">
+            <div class="thumb"><img src="https://i0.wp.com/halalmui.org/wp-content/uploads/2022/07/Fermentasi_Media_Padat_dari_Tempe_sampai_Enzim_11zon.jpg?w=1000&ssl=1" alt="Logo Tempe" width="80"></div>
+            <div class="pinfo">
+              <h3>Tempe</h3>
+              <div class="meta">Rp 6.000 / Bungkus • Stok 30</div>
+              <div class="paction">
+                <button class="btn">Tambah</button>
+                <button class="btn ghost">Detail</button>
+              </div>
+            </div>
+          </article>
+
+<article class="product" role="listitem">
+<div class="thumb"><img src="https://asset.pesansayur.aws.lrsoft.id/module/shop/asset/img/item/terong_ungu.jpg" alt="sayur terong" width="80"></div>
+<div class="pinfo">
+<h3>Terong</h3>
+<div class="meta">Rp 7.000 / kg • Stok 30</div>
+<div class="paction">
+<button class="btn">Tambah</button>
+<button class="btn ghost">Detail</button>
+</div>
+</div>
+</article>
+
+<article class="product" role="listitem">
+<div class="thumb"><img src="data:image/jpeg;base64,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" alt="sayur kentang" width="80"></div>
+<div class="pinfo">
+<h3>Kentang</h3>
+<div class="meta">Rp 9.000 / kg • Stok 50</div>
+<div class="paction">
+<button class="btn">Tambah</button>
+<button class="btn ghost">Detail</button>
+</div>
+</div>
+</article>
+
+<article class="product" role="listitem">
+<div class="thumb"><img src="https://asset-2.tribunnews.com/jabar/foto/bank/images/cengek-cabe-rawit.jpg" alt="sayur cengek" width="80"></div>
+<div class="pinfo">
+<h3>Cengek</h3>
+<div class="meta">Rp 5.500 / kg • Stok 30</div>
+<div class="paction">
+<button class="btn">Tambah</button>
+<button class="btn ghost">Detail</button>
+</div>
+</div>
+</article>
+
+<article class="product" role="listitem">
+<div class="thumb"><img src="https://img.lazcdn.com/g/ff/kf/S3e71a25e52f042c398e803f14cc6e4a8n.jpg_720x720q80.jpg_.webp" alt="sayur tahu" width="80"></div>
+<div class="pinfo">
+<h3>Tahu</h3>
+<div class="meta">Rp 5.000 / bungkus • Stok 50</div>
+<div class="paction">
+<button class="btn">Tambah</button>
+<button class="btn ghost">Detail</button>
+</div>
+</div>
+</article>
+          
+
+        </div>
+
+      </section>
+
+      <aside class="card">
+        <h2>NOTE.</h2>
+        <div class="cart-empty">PERHATIAN!!! Dilarang Menipu, Jika Menipu Torang Kasih Pecah Ko Pu Kepala. </div>
+
+        <div style="margin-top:12px">
+          <div class="cart-item">
+            <div>
+              <strong>Pesanan:</strong>
+              <div class="subtitle">Bayam</div>
+              <div class="subtitle">Kangkung</div>
+              <div class="subtitle">Tempe</div>
+              <div><small>Rp 10.000 • 2 Ikat</small></div>
+              <div><small>Rp 9.000 • 2 Ikat</small></div>
+              <div><small>Rp 12.000 • 2 Bungkus</small></div>
+            </div>
+            <div><small>Qty: 6</small></div>
+          </div>
+        </div>
+
+        <div class="total">
+          <div>Total:</div>
+          <div>Rp 31.000</div>
+          <div class="subtitle">Metode Pembayaran:</div>
+          <div class="subtitle">COD</div>
+        </div>
+
+        <form class="checkout" aria-label="Form Pemesanan">
+          <input type="text" placeholder="Nama lengkap" />
+          <input type="tel" placeholder="Nomor HP" />
+          <input type="text" placeholder="Alamat pengantaran" />
+          <button type="submit" class="full">Buat Pemesanan</button>
+        </form>
+
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    © "Hidup sehat dimulai dari makanan sehat, dan sayur adalah salah satunya".
+  </footer>
+</body>
+</html>
